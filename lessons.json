@@ -1006,6 +1006,105 @@
           "Да. Всегда хорошо иметь альтернативу."
         ]
       ]
+    },
+    {
+      "id": "feed-2026-11-30",
+      "title": "Игнатова: согласование новых договорённостей",
+      "kind": "modern",
+      "forDate": "2026-11-30",
+      "desc": "Confirming the New Arrangements. 6 ранее изученных классических реплик и 12 современных. Понедельник, 10:00 МСК.",
+      "turns": [
+        [
+          "A",
+          "Let me introduce myself. My name is Natasha Petrova.",
+          "Позвольте представиться. Меня зовут Наташа Петрова."
+        ],
+        [
+          "B",
+          "Nice to meet you, Natasha.",
+          "Приятно познакомиться, Наташа."
+        ],
+        [
+          "A",
+          "Is everyone here?",
+          "Все здесь?"
+        ],
+        [
+          "B",
+          "Yes, the group is waiting over there.",
+          "Да, группа ждёт вон там."
+        ],
+        [
+          "A",
+          "Shall we join them?",
+          "Присоединимся к ним?"
+        ],
+        [
+          "B",
+          "Yes, let's.",
+          "Да, давайте."
+        ],
+        [
+          "A",
+          "Have we found a replacement speaker?",
+          "Мы нашли докладчика на замену?"
+        ],
+        [
+          "B",
+          "Yes, she has agreed to give a short talk.",
+          "Да, она согласилась выступить с коротким докладом."
+        ],
+        [
+          "A",
+          "Does the new time suit her?",
+          "Её устраивает новое время?"
+        ],
+        [
+          "B",
+          "She would prefer to speak after lunch.",
+          "Она предпочла бы выступить после обеда."
+        ],
+        [
+          "A",
+          "Can we fit her into the afternoon session?",
+          "Мы можем включить её в дневную сессию?"
+        ],
+        [
+          "B",
+          "I think we can make room for her.",
+          "Думаю, мы можем выделить для неё время."
+        ],
+        [
+          "A",
+          "We'd better inform the other speakers.",
+          "Нам лучше сообщить остальным докладчикам."
+        ],
+        [
+          "B",
+          "I'll send out an updated programme.",
+          "Я разошлю обновлённую программу."
+        ],
+        [
+          "A",
+          "Could you ask everyone to acknowledge the changes?",
+          "Можешь попросить всех подтвердить получение информации об изменениях?"
+        ],
+        [
+          "B",
+          "Certainly. I'll keep track of their replies.",
+          "Конечно. Я буду отслеживать их ответы."
+        ],
+        [
+          "A",
+          "Hopefully, everything will go smoothly.",
+          "Надеюсь, всё пройдёт гладко."
+        ],
+        [
+          "B",
+          "I'm sure we've made the right decision.",
+          "Уверена, что мы приняли правильное решение."
+        ]
+      ]
     }
   ]
 }
