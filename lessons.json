@@ -1105,6 +1105,105 @@
           "Уверена, что мы приняли правильное решение."
         ]
       ]
+    },
+    {
+      "id": "feed-2026-12-01",
+      "title": "Игнатова: напоминания и подтверждения",
+      "kind": "modern",
+      "forDate": "2026-12-01",
+      "desc": "Following Up on Arrangements. Первые 6 реплик — авторская адаптация по знакомым персонажам, не цитата учебника; 12 современных реплик.",
+      "turns": [
+        [
+          "A",
+          "Is that Tony Dakota over there?",
+          "Это Тони Дакота вон там?"
+        ],
+        [
+          "B",
+          "Yes, he's an astronaut from Minnesota.",
+          "Да, он астронавт из Миннесоты."
+        ],
+        [
+          "A",
+          "And who is the woman next to him?",
+          "А кто женщина рядом с ним?"
+        ],
+        [
+          "B",
+          "That's Pat Harris, a physicist from Paris.",
+          "Это Пэт Харрис, физик из Парижа."
+        ],
+        [
+          "A",
+          "Have you met her before?",
+          "Вы встречались с ней раньше?"
+        ],
+        [
+          "B",
+          "No, but I'd be glad to meet her.",
+          "Нет, но я была бы рада познакомиться с ней."
+        ],
+        [
+          "A",
+          "Has everyone received the revised programme?",
+          "Все получили обновлённую программу?"
+        ],
+        [
+          "B",
+          "Two participants haven't replied so far.",
+          "Два участника пока не ответили."
+        ],
+        [
+          "A",
+          "Perhaps they haven't seen the email.",
+          "Возможно, они не видели письмо."
+        ],
+        [
+          "B",
+          "Shall I send them a gentle reminder?",
+          "Отправить им вежливое напоминание?"
+        ],
+        [
+          "A",
+          "Yes, but keep it brief.",
+          "Да, но напиши коротко."
+        ],
+        [
+          "B",
+          "Should I include the revised starting time?",
+          "Указать изменённое время начала?"
+        ],
+        [
+          "A",
+          "Please do, and mention the room number as well.",
+          "Да, пожалуйста, и также укажи номер аудитории."
+        ],
+        [
+          "B",
+          "What if we still don't hear from them?",
+          "А если мы всё равно не получим от них ответа?"
+        ],
+        [
+          "A",
+          "We can reach them by phone instead.",
+          "Тогда мы можем связаться с ними по телефону."
+        ],
+        [
+          "B",
+          "I'll wait until noon before calling.",
+          "Я подожду до полудня, прежде чем звонить."
+        ],
+        [
+          "A",
+          "That sounds reasonable.",
+          "Звучит разумно."
+        ],
+        [
+          "B",
+          "I'll keep you posted.",
+          "Я буду держать тебя в курсе."
+        ]
+      ]
     }
   ]
 }
