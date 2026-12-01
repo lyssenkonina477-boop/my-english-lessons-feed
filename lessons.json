@@ -1204,6 +1204,105 @@
           "Я буду держать тебя в курсе."
         ]
       ]
+    },
+    {
+      "id": "feed-2026-12-02",
+      "title": "Игнатова: заключительная проверка перед мероприятием",
+      "kind": "modern",
+      "forDate": "2026-12-02",
+      "desc": "Final Preparations. 6 реплик — авторская адаптация классического материала; 12 новых современных реплик. Среда, 10:00 МСК.",
+      "turns": [
+        [
+          "A",
+          "Is Emma here yet?",
+          "Эмма уже здесь?"
+        ],
+        [
+          "B",
+          "Not yet. She is on her way.",
+          "Пока нет. Она уже в пути."
+        ],
+        [
+          "A",
+          "Shall we wait for her?",
+          "Подождём её?"
+        ],
+        [
+          "B",
+          "Yes, I think we should.",
+          "Да, думаю, стоит."
+        ],
+        [
+          "A",
+          "Would you like to meet Pat Harris?",
+          "Хотели бы вы познакомиться с Пэт Харрис?"
+        ],
+        [
+          "B",
+          "Certainly. I'd be delighted.",
+          "Конечно. С удовольствием."
+        ],
+        [
+          "A",
+          "Did you manage to get hold of the last two participants?",
+          "Тебе удалось связаться с двумя оставшимися участниками?"
+        ],
+        [
+          "B",
+          "Yes, they both confirmed their attendance.",
+          "Да, оба подтвердили своё участие."
+        ],
+        [
+          "A",
+          "That's a relief. Is anything else outstanding?",
+          "Какое облегчение. Осталось что-нибудь нерешённое?"
+        ],
+        [
+          "B",
+          "We still need to check the equipment in the room.",
+          "Нам ещё нужно проверить оборудование в зале."
+        ],
+        [
+          "A",
+          "Could we do a quick sound check before the session?",
+          "Можем быстро проверить звук перед началом заседания?"
+        ],
+        [
+          "B",
+          "Of course. I'll ask the technician to come early.",
+          "Конечно. Я попрошу техника прийти пораньше."
+        ],
+        [
+          "A",
+          "What about the presentation slides?",
+          "А как насчёт слайдов презентации?"
+        ],
+        [
+          "B",
+          "I've saved a copy on my laptop just in case.",
+          "Я сохранила копию на ноутбуке на всякий случай."
+        ],
+        [
+          "A",
+          "Good idea. We don't want any last-minute surprises.",
+          "Хорошая идея. Нам не нужны сюрпризы в последний момент."
+        ],
+        [
+          "B",
+          "I'll go through the checklist once more.",
+          "Я ещё раз пройдусь по контрольному списку."
+        ],
+        [
+          "A",
+          "Let me know if anything needs attention.",
+          "Сообщи мне, если что-нибудь потребует внимания."
+        ],
+        [
+          "B",
+          "Will do. We're almost ready to get started.",
+          "Хорошо. Мы почти готовы начать."
+        ]
+      ]
     }
   ]
 }
