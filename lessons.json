@@ -1303,6 +1303,105 @@
           "Хорошо. Мы почти готовы начать."
         ]
       ]
+    },
+    {
+      "id": "feed-2026-12-03",
+      "title": "Игнатова: открытие мероприятия",
+      "kind": "modern",
+      "forDate": "2026-12-03",
+      "desc": "Opening the Event. 6 реплик — авторская адаптация классического блока, 12 современных реплик.",
+      "turns": [
+        [
+          "A",
+          "Is Mr. West staying at the hotel?",
+          "Господин Уэст остановился в гостинице?"
+        ],
+        [
+          "B",
+          "Yes, he arrived yesterday.",
+          "Да, он приехал вчера."
+        ],
+        [
+          "A",
+          "When is he leaving Moscow?",
+          "Когда он уезжает из Москвы?"
+        ],
+        [
+          "B",
+          "On Saturday morning.",
+          "В субботу утром."
+        ],
+        [
+          "A",
+          "Shall we invite him to dinner?",
+          "Пригласим его на ужин?"
+        ],
+        [
+          "B",
+          "I think he would be pleased.",
+          "Думаю, он будет рад."
+        ],
+        [
+          "A",
+          "The first session is about to begin.",
+          "Первая сессия вот-вот начнётся."
+        ],
+        [
+          "B",
+          "Are all the guests seated?",
+          "Все гости заняли свои места?"
+        ],
+        [
+          "A",
+          "Almost. A few people are still in the corridor.",
+          "Почти. Несколько человек ещё в коридоре."
+        ],
+        [
+          "B",
+          "Could you ask them to come in?",
+          "Можешь попросить их войти?"
+        ],
+        [
+          "A",
+          "Certainly. Shall we close the doors afterwards?",
+          "Конечно. Закроем после этого двери?"
+        ],
+        [
+          "B",
+          "Yes, but leave one door open for latecomers.",
+          "Да, но оставь одну дверь открытой для опоздавших."
+        ],
+        [
+          "A",
+          "Who is going to make the opening remarks?",
+          "Кто выступит со вступительным словом?"
+        ],
+        [
+          "B",
+          "Professor Berg will welcome the audience.",
+          "Профессор Берг поприветствует аудиторию."
+        ],
+        [
+          "A",
+          "How long should we allow for the introduction?",
+          "Сколько времени выделить на вступление?"
+        ],
+        [
+          "B",
+          "Five minutes should be plenty.",
+          "Пяти минут должно быть вполне достаточно."
+        ],
+        [
+          "A",
+          "I'll let him know that we're ready to begin.",
+          "Я сообщу ему, что мы готовы начать."
+        ],
+        [
+          "B",
+          "Great. Let's get the session under way.",
+          "Отлично. Давай начнём сессию."
+        ]
+      ]
     }
   ]
 }
