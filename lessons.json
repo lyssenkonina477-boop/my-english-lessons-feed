@@ -1402,6 +1402,105 @@
           "Отлично. Давай начнём сессию."
         ]
       ]
+    },
+    {
+      "id": "feed-2026-12-07",
+      "title": "Handling Questions and Discussion — Ответы на вопросы и ведение дискуссии",
+      "kind": "modern",
+      "forDate": "2026-12-07",
+      "desc": "Материал на 7–9 декабря: 6 реплик авторской адаптации в стиле Игнатовой и 12 современных реплик; отработка вопросов, уточнений и обсуждения.",
+      "turns": [
+        [
+          "A",
+          "Did you enjoy Professor Berg's lecture?",
+          "Вам понравилась лекция профессора Берга?"
+        ],
+        [
+          "B",
+          "Yes, I found it very interesting.",
+          "Да, она показалась мне очень интересной."
+        ],
+        [
+          "A",
+          "What was the subject of his lecture?",
+          "Какова была тема его лекции?"
+        ],
+        [
+          "B",
+          "He spoke about foreign languages.",
+          "Он говорил об иностранных языках."
+        ],
+        [
+          "A",
+          "Did you have a chance to speak to him?",
+          "Вам удалось с ним поговорить?"
+        ],
+        [
+          "B",
+          "Yes, we had a short conversation.",
+          "Да, мы немного поговорили."
+        ],
+        [
+          "A",
+          "Shall we open the floor to questions?",
+          "Предоставим аудитории возможность задать вопросы?"
+        ],
+        [
+          "B",
+          "Yes, there are several hands up already.",
+          "Да, несколько человек уже подняли руки."
+        ],
+        [
+          "A",
+          "Could you pass the microphone to the lady in the front row?",
+          "Можешь передать микрофон женщине в первом ряду?"
+        ],
+        [
+          "B",
+          "Certainly. I think she has a question about the presentation.",
+          "Конечно. Думаю, у неё вопрос по презентации."
+        ],
+        [
+          "A",
+          "I'm not quite sure I understood her question.",
+          "Не совсем уверена, что поняла её вопрос."
+        ],
+        [
+          "B",
+          "Perhaps we should ask her to rephrase it.",
+          "Возможно, стоит попросить её сформулировать вопрос иначе."
+        ],
+        [
+          "A",
+          "Could you explain what you mean by that?",
+          "Не могли бы вы объяснить, что имеете в виду?"
+        ],
+        [
+          "B",
+          "I think she's asking for a practical example.",
+          "Думаю, она просит привести практический пример."
+        ],
+        [
+          "A",
+          "That makes much more sense now.",
+          "Теперь это гораздо понятнее."
+        ],
+        [
+          "B",
+          "Would you like to add anything to the answer?",
+          "Ты хотела бы что-нибудь добавить к ответу?"
+        ],
+        [
+          "A",
+          "I'd like to make one more point.",
+          "Я хотела бы отметить ещё один момент."
+        ],
+        [
+          "B",
+          "Go ahead. We still have a few minutes left.",
+          "Продолжай. У нас ещё осталось несколько минут."
+        ]
+      ]
     }
   ]
 }
