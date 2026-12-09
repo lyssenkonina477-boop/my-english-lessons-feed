@@ -1501,6 +1501,105 @@
           "Продолжай. У нас ещё осталось несколько минут."
         ]
       ]
+    },
+    {
+      "id": "feed-2026-12-10",
+      "title": "Игнатова: обмен мнениями и дальнейшие шаги",
+      "kind": "modern",
+      "forDate": "2026-12-10",
+      "desc": "Sharing Opinions and Next Steps. 10–12 декабря. Первые 6 реплик — авторская адаптация, следующие 12 — современный диалог.",
+      "turns": [
+        [
+          "A",
+          "Are you interested in Professor Berg's research?",
+          "Вас интересуют исследования профессора Берга?"
+        ],
+        [
+          "B",
+          "Yes, especially his work on languages.",
+          "Да, особенно его работа в области языков."
+        ],
+        [
+          "A",
+          "Have you read any of his articles?",
+          "Вы читали какие-нибудь его статьи?"
+        ],
+        [
+          "B",
+          "Not yet, but I'd like to read them.",
+          "Пока нет, но мне хотелось бы их прочитать."
+        ],
+        [
+          "A",
+          "Would you like to borrow this book?",
+          "Хотите взять почитать эту книгу?"
+        ],
+        [
+          "B",
+          "Thank you. That's very kind of you.",
+          "Спасибо. Это очень любезно с вашей стороны."
+        ],
+        [
+          "A",
+          "What did you think of the discussion?",
+          "Что ты думаешь об обсуждении?"
+        ],
+        [
+          "B",
+          "I found some of the suggestions quite useful.",
+          "Некоторые предложения показались мне весьма полезными."
+        ],
+        [
+          "A",
+          "Which idea stood out to you?",
+          "Какая идея особенно запомнилась тебе?"
+        ],
+        [
+          "B",
+          "The idea of working in smaller groups.",
+          "Идея работать в небольших группах."
+        ],
+        [
+          "A",
+          "Do you think we could put it into practice?",
+          "Как думаешь, мы могли бы применить её на практике?"
+        ],
+        [
+          "B",
+          "It's worth trying, at least on a small scale.",
+          "Стоит попробовать, хотя бы в небольшом масштабе."
+        ],
+        [
+          "A",
+          "What would be a good starting point?",
+          "С чего лучше начать?"
+        ],
+        [
+          "B",
+          "We could draw up a simple plan.",
+          "Мы могли бы составить простой план."
+        ],
+        [
+          "A",
+          "Would you mind sharing your notes with me?",
+          "Ты не против поделиться со мной своими записями?"
+        ],
+        [
+          "B",
+          "Not at all. I'll send them over this afternoon.",
+          "Конечно, не против. Я пришлю их сегодня после обеда."
+        ],
+        [
+          "A",
+          "Let's go over the main points together tomorrow.",
+          "Давай завтра вместе рассмотрим основные моменты."
+        ],
+        [
+          "B",
+          "Sounds good. We can decide what to do next.",
+          "Хорошо. Мы сможем решить, что делать дальше."
+        ]
+      ]
     }
   ]
 }
