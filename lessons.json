@@ -1600,6 +1600,105 @@
           "Хорошо. Мы сможем решить, что делать дальше."
         ]
       ]
+    },
+    {
+      "id": "feed-2026-12-14",
+      "title": "Игнатова: от плана к действию",
+      "kind": "modern",
+      "forDate": "2026-12-14",
+      "desc": "Turning Plans into Action. 14–16 декабря. Первые 6 реплик — авторская адаптация, следующие 12 — современный диалог.",
+      "turns": [
+        [
+          "A",
+          "Have you finished the book I lent you?",
+          "Вы дочитали книгу, которую я вам одолжил?"
+        ],
+        [
+          "B",
+          "I have read the first two chapters.",
+          "Я прочитала первые две главы."
+        ],
+        [
+          "A",
+          "Do you find the language difficult?",
+          "Язык кажется вам трудным?"
+        ],
+        [
+          "B",
+          "Some passages are rather difficult to understand.",
+          "Некоторые отрывки довольно трудно понять."
+        ],
+        [
+          "A",
+          "You may keep the book for another week.",
+          "Можете оставить книгу у себя ещё на неделю."
+        ],
+        [
+          "B",
+          "That would give me enough time to finish it.",
+          "Это даст мне достаточно времени, чтобы дочитать её."
+        ],
+        [
+          "A",
+          "I've looked through your notes. Where shall we begin?",
+          "Я просмотрела твои записи. С чего начнём?"
+        ],
+        [
+          "B",
+          "Let's narrow it down to two priorities.",
+          "Давай ограничимся двумя приоритетными задачами."
+        ],
+        [
+          "A",
+          "Which task is the most urgent?",
+          "Какая задача самая срочная?"
+        ],
+        [
+          "B",
+          "We need to find a suitable room first.",
+          "Сначала нам нужно найти подходящее помещение."
+        ],
+        [
+          "A",
+          "How about asking the library for help?",
+          "Как насчёт того, чтобы обратиться за помощью в библиотеку?"
+        ],
+        [
+          "B",
+          "That might work. They have a small meeting room.",
+          "Это может сработать. У них есть небольшая переговорная."
+        ],
+        [
+          "A",
+          "Can you find out when it is available?",
+          "Можешь узнать, когда оно свободно?"
+        ],
+        [
+          "B",
+          "I'll check with them and get back to you.",
+          "Я уточню у них и сообщу тебе."
+        ],
+        [
+          "A",
+          "Meanwhile, I can work on the list of materials.",
+          "Тем временем я могу заняться списком материалов."
+        ],
+        [
+          "B",
+          "Make sure we have everything we need.",
+          "Убедись, что у нас есть всё необходимое."
+        ],
+        [
+          "A",
+          "Shall we compare our results on Wednesday?",
+          "Сравним наши результаты в среду?"
+        ],
+        [
+          "B",
+          "Yes, that will give us time to sort things out.",
+          "Да, это даст нам время во всём разобраться."
+        ]
+      ]
     }
   ]
 }
