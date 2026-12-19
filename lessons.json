@@ -1699,6 +1699,105 @@
           "Да, это даст нам время во всём разобраться."
         ]
       ]
+    },
+    {
+      "id": "feed-2026-12-21",
+      "title": "Игнатова: проверка результатов и решение проблем",
+      "kind": "modern",
+      "forDate": "2026-12-21",
+      "desc": "Checking Progress and Solving Problems. 21–23 декабря. Первые 6 реплик — авторская адаптация, следующие 12 — современный диалог.",
+      "turns": [
+        [
+          "A",
+          "Have you had time to finish the book?",
+          "У вас было время дочитать книгу?"
+        ],
+        [
+          "B",
+          "Yes, I finished it yesterday.",
+          "Да, я дочитала её вчера."
+        ],
+        [
+          "A",
+          "What impressed you most?",
+          "Что произвело на вас наибольшее впечатление?"
+        ],
+        [
+          "B",
+          "The author's approach to learning languages.",
+          "Подход автора к изучению языков."
+        ],
+        [
+          "A",
+          "Would you recommend it to other students?",
+          "Вы бы рекомендовали её другим студентам?"
+        ],
+        [
+          "B",
+          "Yes, I think they would find it helpful.",
+          "Да, думаю, она была бы им полезна."
+        ],
+        [
+          "A",
+          "How are things coming along?",
+          "Как продвигаются дела?"
+        ],
+        [
+          "B",
+          "We've made quite a bit of progress.",
+          "Мы довольно значительно продвинулись."
+        ],
+        [
+          "A",
+          "Have you managed to book the room?",
+          "Тебе удалось забронировать помещение?"
+        ],
+        [
+          "B",
+          "Yes, but we've run into a small problem.",
+          "Да, но мы столкнулись с небольшой проблемой."
+        ],
+        [
+          "A",
+          "What's holding us up?",
+          "Что нас задерживает?"
+        ],
+        [
+          "B",
+          "We're still waiting for the equipment.",
+          "Мы всё ещё ждём оборудование."
+        ],
+        [
+          "A",
+          "Is there anything we can do in the meantime?",
+          "Можем ли мы пока что-нибудь сделать?"
+        ],
+        [
+          "B",
+          "We could prepare the materials in advance.",
+          "Мы могли бы подготовить материалы заранее."
+        ],
+        [
+          "A",
+          "That would save us some time.",
+          "Это позволило бы нам сэкономить время."
+        ],
+        [
+          "B",
+          "I'll take care of it this afternoon.",
+          "Я займусь этим сегодня после обеда."
+        ],
+        [
+          "A",
+          "Let me know how it goes.",
+          "Сообщи мне, как всё пройдёт."
+        ],
+        [
+          "B",
+          "Of course. I'll give you an update tomorrow.",
+          "Конечно. Завтра сообщу тебе о результатах."
+        ]
+      ]
     }
   ]
 }
