@@ -1798,6 +1798,105 @@
           "Конечно. Завтра сообщу тебе о результатах."
         ]
       ]
+    },
+    {
+      "id": "feed-2026-12-24",
+      "title": "Everything Is Ready — Всё готово",
+      "kind": "modern",
+      "forDate": "2026-12-24",
+      "desc": "Занятия 24–26 декабря 2026. Первые 6 реплик — авторская адаптация в стиле Игнатовой; остальные 12 — современный диалог. Проверка готовности мероприятия.",
+      "turns": [
+        [
+          "A",
+          "When does the library close?",
+          "Когда закрывается библиотека?"
+        ],
+        [
+          "B",
+          "It is open until eight o'clock.",
+          "Она открыта до восьми часов."
+        ],
+        [
+          "A",
+          "May I leave my books here?",
+          "Могу я оставить здесь свои книги?"
+        ],
+        [
+          "B",
+          "Certainly, if you wish.",
+          "Конечно, если хотите."
+        ],
+        [
+          "A",
+          "I shall come back in an hour.",
+          "Я вернусь через час."
+        ],
+        [
+          "B",
+          "Very well. I'll be here.",
+          "Хорошо. Я буду здесь."
+        ],
+        [
+          "A",
+          "Has the equipment arrived yet?",
+          "Оборудование уже доставили?"
+        ],
+        [
+          "B",
+          "Yes, it turned up this morning.",
+          "Да, его доставили сегодня утром."
+        ],
+        [
+          "A",
+          "Have you had a chance to test it?",
+          "Тебе удалось его проверить?"
+        ],
+        [
+          "B",
+          "Everything seems to be working fine.",
+          "Кажется, всё работает нормально."
+        ],
+        [
+          "A",
+          "Is there anything else we need to check?",
+          "Нужно ли нам проверить что-нибудь ещё?"
+        ],
+        [
+          "B",
+          "We should double-check the arrangements.",
+          "Нам следует ещё раз проверить организационные детали."
+        ],
+        [
+          "A",
+          "What if more people turn up than expected?",
+          "А если придёт больше людей, чем ожидалось?"
+        ],
+        [
+          "B",
+          "We can bring in a few extra chairs.",
+          "Мы можем принести несколько дополнительных стульев."
+        ],
+        [
+          "A",
+          "That's a good idea, just in case.",
+          "Хорошая идея, на всякий случай."
+        ],
+        [
+          "B",
+          "I'll have everything ready by noon.",
+          "К полудню у меня всё будет готово."
+        ],
+        [
+          "A",
+          "It looks like we're all set.",
+          "Похоже, у нас всё готово."
+        ],
+        [
+          "B",
+          "I hope everything goes smoothly.",
+          "Надеюсь, всё пройдёт гладко."
+        ]
+      ]
     }
   ]
 }
