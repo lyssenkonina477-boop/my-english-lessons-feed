@@ -1897,6 +1897,105 @@
           "Надеюсь, всё пройдёт гладко."
         ]
       ]
+    },
+    {
+      "id": "feed-2026-12-28",
+      "title": "Looking Back — Подводим итоги",
+      "kind": "modern",
+      "forDate": "2026-12-28",
+      "desc": "28–30 декабря. Первые 6 реплик — авторская адаптация в стиле Игнатовой, не цитаты; следующие 12 — современный диалог.",
+      "turns": [
+        [
+          "A",
+          "Did you attend the lecture yesterday?",
+          "Вы присутствовали вчера на лекции?"
+        ],
+        [
+          "B",
+          "Yes, I found it most informative.",
+          "Да, она показалась мне весьма познавательной."
+        ],
+        [
+          "A",
+          "Was the hall crowded?",
+          "Зал был переполнен?"
+        ],
+        [
+          "B",
+          "Nearly every seat was taken.",
+          "Почти все места были заняты."
+        ],
+        [
+          "A",
+          "Did you have an opportunity to speak to the lecturer?",
+          "У вас была возможность поговорить с лектором?"
+        ],
+        [
+          "B",
+          "Yes, we had a brief conversation afterwards.",
+          "Да, после лекции мы немного поговорили."
+        ],
+        [
+          "A",
+          "How did the event go in the end?",
+          "Как в итоге прошло мероприятие?"
+        ],
+        [
+          "B",
+          "It went better than we had hoped.",
+          "Оно прошло лучше, чем мы надеялись."
+        ],
+        [
+          "A",
+          "Did you get any feedback?",
+          "Ты получила какие-нибудь отзывы?"
+        ],
+        [
+          "B",
+          "Several people said they found it useful.",
+          "Несколько человек сказали, что мероприятие было полезным."
+        ],
+        [
+          "A",
+          "Was there anything we could have done better?",
+          "Было ли что-то, что мы могли бы сделать лучше?"
+        ],
+        [
+          "B",
+          "We could have allowed more time for questions.",
+          "Мы могли бы выделить больше времени на вопросы."
+        ],
+        [
+          "A",
+          "I'll keep that in mind for next time.",
+          "Я учту это в следующий раз."
+        ],
+        [
+          "B",
+          "Shall we send everyone a short summary?",
+          "Может, разошлём всем краткое резюме?"
+        ],
+        [
+          "A",
+          "Yes, let's include the main conclusions.",
+          "Да, давай включим основные выводы."
+        ],
+        [
+          "B",
+          "I'll put together a draft tomorrow.",
+          "Я подготовлю черновик завтра."
+        ],
+        [
+          "A",
+          "There's no rush. We can review it after the holidays.",
+          "Спешить некуда. Мы можем просмотреть его после праздников."
+        ],
+        [
+          "B",
+          "That sounds like a sensible plan.",
+          "Звучит как разумный план."
+        ]
+      ]
     }
   ]
 }
